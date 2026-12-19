@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Dian 
 
-<p align="center">
+<h3 align="center">
   <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="20" />
   Welcome to my GitHub profile!
   <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="20" />
-</p>
+</h3>
 
 ![Banner](assets/banner.png)
 
@@ -22,14 +22,20 @@
 <br>
 
 <div>
-  🛠 My Tech Stack:<br>
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=afkdiann&layout=donut&langs_count=5&theme=dracula&hide_border=true"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=afkdiann&layout=donut&langs_count=5&theme=dracula&hide_border=true" width="48%" /></a>
-  <ul>
-  <li>Languages: Python, Java, C#</li> 
-  <li>Data Science/Machine Learning: NumPy, Pandas, Matplotlib, Scikit-Learn, Keras</li>
-  <li>Web Dev: ReactJs, TailwindCSS, Spring Boot, NextJs</li>
-  <li>Tools: Jupyter Notebooks, Git, GitHub, Linux, Figma</li>
-  </ul>
+  🛠 Languages and Tools:<br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="65"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="65"/>
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" alt="C" title="C" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="65"/>  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="65"/>   
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="65"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="65"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="65"/>  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="65"/>
 </div>
 
 <br>
