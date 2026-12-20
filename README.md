@@ -19,10 +19,8 @@
   </ul>
 </div>
 
-<br>
-
 <div>
-  🛠 Languages and Tools:<br>
+  <h3>🛠 Languages and Tools</h3>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55"/>    
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="55"/>
   <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" alt="C" title="C" width="55"/>
@@ -38,26 +36,23 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="55"/>
 </div>
 
-<br>
-
 <div>
-  📊 GitHub Stats:<br>
-  <a href="https://github-stats-extended.vercel.app/api?username=afkdiann&rank_icon=github&custom_title=My%20GitHub%20Stats&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true"><img src="https://github-stats-extended.vercel.app/api?username=afkdiann&rank_icon=github&custom_title=My%20GitHub%20Stats&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true" width="48%" /></a>
+  <h3>📊 GitHub Stats</h3>
+ <img src="https://github-stats-extended.vercel.app/api?username=afkdiann&rank_icon=github&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true&card_width=450&line_height=20" width="48%"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=afkdiann&layout=compact&langs_count=5&theme=dracula&hide_border=true&card_width=450" width="48%"/>
 </div>
 
-
-<br>
-
 <div>
-  📫 How to Reach Me:<br>
+  <h3>📫 How to Reach Me:</h3>
   <ul>
     <li>Email: dianchengt123@gmail.com<br></li>
     <li>LinkedIn: <a href="https://www.linkedin.com/in/dianchengtang/">linkedin.com/in/dianchengtang/</a></li>
   </ul>
 </div>
 
-<br>
-
 <div>
-  ✨ Fun Fact: The first programming language I ever learned was a block-based one called Snap! Without it, I don't think I would have ever discovered my passion for coding...
+  <h3>✨ Fun Fact: </h3>
+  <ul>
+    <li>The first programming language I ever learned was a block-based one called Snap! Without it, I don't think I would have ever discovered my passion for coding...</li>
+  </ul>
 </div>
