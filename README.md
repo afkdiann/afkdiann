@@ -43,7 +43,7 @@
 </div>
 
 <div>
-  <h3>📫 How to Reach Me:</h3>
+  <h3>📫 How to Reach Me</h3>
   <ul>
     <li>Email: dianchengt123@gmail.com<br></li>
     <li>LinkedIn: <a href="https://www.linkedin.com/in/dianchengtang/">linkedin.com/in/dianchengtang/</a></li>
@@ -51,7 +51,7 @@
 </div>
 
 <div>
-  <h3>✨ Fun Fact: </h3>
+  <h3>✨ Fun Fact</h3>
   <ul>
     <li>The first programming language I ever learned was a block-based one called Snap! Without it, I don't think I would have ever discovered my passion for coding...</li>
   </ul>
