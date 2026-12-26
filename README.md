@@ -38,8 +38,8 @@
 
 <div>
   <h3>📊 GitHub Stats</h3>
- <img src="https://github-stats-extended.vercel.app/api?username=afkdiann&rank_icon=github&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true&card_width=450&line_height=20" width="48%"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=afkdiann&layout=compact&langs_count=5&theme=dracula&hide_border=true&card_width=450" width="48%"/>
+ <img src="https://github-stats-extended.vercel.app/api?username=afkdiann&rank_icon=github&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true&card_width=450&line_height=24" width="48%"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=afkdiann&layout=compact&langs_count=8&theme=dracula&hide_border=true&card_width=450" width="48%"/>
 </div>
 
 <div>
